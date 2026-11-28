@@ -1,0 +1,3 @@
+- Added `auth.js` with a login helper.
+- Modified `src.js` to add subtraction.
+- Changed 2 files.

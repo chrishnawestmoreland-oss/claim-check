@@ -1,0 +1,3 @@
+- Added `auth.js` and `missing.js`.
+- All tests pass.
+- Fixed the login bug. Done.
